@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1594 134" fill="none">
+<defs>
+<linearGradient id="body" x2="0" y2="1"><stop stop-color="#34485f"/><stop offset=".077" stop-color="#90a6b6"/><stop offset=".135" stop-color="#c3d3de"/><stop offset=".23" stop-color="#658395"/><stop offset=".7" stop-color="#2c455d"/><stop offset=".8" stop-color="#193650"/><stop offset="1" stop-color="#0d1620"/></linearGradient>
+<linearGradient id="window" x2=".15" y2="1"><stop stop-color="#fff0c2"/><stop offset=".24" stop-color="#efc796"/><stop offset=".92" stop-color="#977751"/><stop offset="1" stop-color="#493c32"/></linearGradient>
+<linearGradient id="beam"><stop stop-color="#fff2c3"/><stop offset="1" stop-color="#ffdd8e" stop-opacity="0"/></linearGradient>
+<path id="person" d="M0 0v-9q1-8 7-10a6 6 0 1 1 5 0q7 2 7 10v9" fill="#282c35"/>
+<g id="pair">
+<rect width="92" height="37" rx="5" fill="url(#window)"/>
+<path d="M46 0v37m-41-31h82" stroke="#423f3e" stroke-width="2"/>
+<use href="#person" x="8" y="37"/><use href="#person" x="52" y="37"/><use href="#person" x="67" y="37"/>
+<path d="M8 37 25 0h14L22 37zm44 0L69 0h6L58 37z" fill="#fff" opacity=".16"/>
+</g>
+<g id="door"><rect width="62" height="77" rx="3" fill="url(#body)" stroke="#101c2c"/>
+<rect x="5" y="9" width="22" height="40" rx="3" fill="url(#window)"/><rect x="35" y="9" width="22" height="40" rx="3" fill="url(#window)"/>
+<path d="M31 0v77" stroke="#111d2c" stroke-width="2"/></g>
+<g id="car">
+<rect x="58" y="97" width="364" height="24" rx="6" fill="#0a1220"/>
+<path d="M25 116h56m306 0h50" stroke="#0b131d" stroke-width="26" stroke-linecap="round" stroke-dasharray="1 34"/>
+<rect x="36" y="2" width="374" height="15" rx="5" fill="#354559"/>
+<rect y="9" width="462" height="103" rx="9" fill="url(#body)"/>
+<path d="M0 28h462v50H0" fill="#0c1e33"/>
+<use href="#door" x="15" y="26"/><use href="#pair" x="88" y="34"/><use href="#door" x="200" y="26"/><use href="#pair" x="282" y="34"/><use href="#door" x="385" y="26"/>
+<path d="M0 86h462" stroke="#f1af68" stroke-width="5"/><path d="M0 93h462m-462 17h462" stroke="#eaefed" stroke-opacity=".6"/>
+</g></defs>
+<path d="M84 60h1386" stroke="#0b1724" stroke-width="88"/>
+<use href="#car" x="80"/><use href="#car" x="554"/><use href="#car" x="1028"/>
+<path d="M84 9H64Q39 9 24 36L6 77Q-6 112 45 112h39M1482 9h19q26 0 47 36l20 38q10 29-34 29h-52" fill="url(#body)"/>
+<path d="M79 28H30L8 78h71M1490 28h43l29 50h-72" fill="#102132"/>
+<path d="M1503 34h27l19 35h-46zM62 34H33L16 69h46Z" fill="#638193"/><path d="M1504 34h26l6 10-32 18" fill="#a8c4cd" opacity=".4"/>
+<path d="M5 86h77m1406 0h78" stroke="#ffb665" stroke-width="5"/>
+<path d="M1512 91h48l-10 6h-29Z" fill="#fff8e3"/><path d="M1532 94l62-17v30Z" fill="url(#beam)"/><path d="M15 94h27" stroke="#ff573f" stroke-width="5"/>
+</svg>

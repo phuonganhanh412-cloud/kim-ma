@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#08101b">
+<title>Sau hàng rào Kim Mã · T2.01 | YDCC 2026</title>
+<meta name="description" content="Nhóm T2.01 lắng nghe những người sống và làm việc quanh ga ngầm Kim Mã kể về bụi, tiếng ồn và lối đi trước cửa nhà.">
+<link rel="icon" href="metro.svg" type="image/svg+xml">
+<link rel="preload" href="media/kim-ma.webp" as="image">
+<link rel="stylesheet" href="fonts.css?v=2.2">
+<link rel="stylesheet" href="style.css?v=2.2">
+<link rel="stylesheet" href="motion.css?v=2.2">
+<script src="lenis.min.js" defer></script>
+<script src="words.js?v=2.2" defer></script>
+<script src="script.js?v=2.2" defer></script>
+<script src="motion.js?v=2.2" defer></script>
+</head>
+<body>
+<div id="opening" aria-hidden="true" hidden>
+ <div class="doors left"><div class="glass"></div><span>S9</span></div>
+ <div class="doors right"><div class="glass"></div><span>Kim Mã</span></div>
+ <div class="op-brand"><img alt="" src="metro.svg"> YDCC 2026 &nbsp; / &nbsp; T2.01</div>
+</div>
+<div id="pointer" aria-hidden="true"></div>
+<a class="skip" href="#mo-dau">Đến nội dung</a>
+<header id="mast">
+ <a href="#mo-dau" class="brand" aria-label="YDCC 2026, trở về đầu trang"><img src="metro.svg" width="45" height="45" alt=""><span>YDCC <b>2026</b><small>AIR-CHITECTS LAB</small></span></a>
+ <nav id="nav" aria-label="Chương">
+ <a href="#mo-dau" aria-current="location">Mở đầu</a><a href="#thuc-dia">Thực địa</a><a href="#loi-ke">Lời kể</a><a href="#phat-hien">Phát hiện</a><a href="#doi-chieu">Đối chiếu</a><a href="#co-hoi">Cơ hội</a>
+ </nav>
+ <div class="actions">
+ <div class="languages" role="group" aria-label="Ngôn ngữ"><button data-lang="vi" aria-pressed="true">VI</button><span></span><button data-lang="en" aria-pressed="false">EN</button></div>
+  <div class="mixer">
+   <button id="sound" class="round" aria-label="Âm thanh" aria-controls="modes" aria-expanded="false" title="Âm thanh"><i data-icon="loud"></i></button>
+   <div id="modes" hidden>
+    <button id="fx" role="switch" aria-checked="true"><span>Tiếng bấm</span><i></i></button>
+    <button id="music" role="switch" aria-checked="false"><span>Nhạc nền</span><i></i></button>
+   </div>
+  </div>
+ <button id="present" class="pill dark"><i data-icon="screen"></i><span>Trình chiếu</span></button>
+ <button id="menu" class="round" aria-label="Mở mục lục" aria-expanded="false" aria-controls="nav"><i data-icon="menu"></i></button>
+ </div>
+ <div class="progress"></div>
+</header>
+<main>
+<section id="mo-dau" class="scene hero" aria-labelledby="title">
+ <div class="land" aria-hidden="true">
+   <div class="lens current"><img src="media/kim-ma.webp" fetchpriority="high" draggable="false" alt=""><i class="beacon"></i></div>
+   <div class="lens"><img src="media/dem.webp" draggable="false" alt=""></div>
+   <div class="lens"><img src="media/pho.webp" draggable="false" alt=""></div>
+ </div>
+ <canvas id="dust" aria-hidden="true"></canvas><div class="wash"></div>
+ <div class="points">
+  <button class="hotspot crane" data-photo="1" aria-label="Xem phía trong công trường"><i data-icon="plus"></i><span>Công trường</span></button>
+  <button class="hotspot fence" data-photo="0" aria-label="Xem lối đi sau rào tôn"><i data-icon="plus"></i><span>Lối đi sau rào</span></button>
+  <button class="hotspot street" data-photo="2" aria-label="Xem phố lúc lên đèn"><i data-icon="plus"></i><span>Phố lên đèn</span></button>
+ </div>
+ <div class="hero-copy">
+  <div class="kicker"><i data-icon="pin"></i><span>Hà Nội</span> <b></b> 12.12.2026 <b></b> <span>Nhóm T2.01</span></div>
+  <div class="headline" aria-live="polite">
+   <h1 id="title"><span>Sau hàng rào</span> <em>Kim Mã</em></h1>
+   <p>Bụi, tiếng ồn và lối đi bị chắn đã thay đổi cuộc sống quanh công trường ga ngầm Kim Mã như thế nào?</p>
+  </div>
+  <div class="row">
+   <a class="pill orange" href="#thuc-dia"><i data-icon="compass"></i><span>Khám phá</span></a>
+   <button class="pill outline clip" data-track="ngay-dem" data-label="Nghe lời kể"><i data-icon="wave"></i><span>Nghe lời kể</span></button>
+  </div>
+ </div>
+ <div class="hero-foot">
+  <a class="scroll" href="#thuc-dia"><i></i><span>Cuộn để khám phá</span></a>
+  <div class="reel" aria-label="Chuyển cảnh">
+   <span id="slide-count">01</span><div class="ticks"><button aria-label="Cảnh 1" data-slide="0" class="active"></button><button aria-label="Cảnh 2" data-slide="1"></button><button aria-label="Cảnh 3" data-slide="2"></button></div><span>03</span>
+   <button id="before" class="round" aria-label="Cảnh trước"><i data-icon="back"></i></button><button id="after" class="round" aria-label="Cảnh tiếp"><i data-icon="forward"></i></button>
+  </div>
+ </div>
+</section>
+<div class="rail" aria-hidden="true"><div class="track"></div><div class="express"><img src="train.svg" alt=""></div><div class="ribbon"></div></div>
+<section class="scene field" id="thuc-dia" aria-labelledby="fieldTitle">
+ <div class="wrap columns">
+  <div class="field-copy rise">
+   <div class="label">Thực địa · Ga S9, phường Giảng Võ</div>
+   <h2 id="fieldTitle">Hai bên<br><em>hàng rào</em></h2>
+   <p>Nhóm quan sát hai khu vực gần và xa công trường vào giờ thấp điểm và cao điểm trên tuyến metro Nhổn – Ga Hà Nội.</p>
+   <div class="observations">
+    <button class="choice active" data-pick="0" aria-pressed="true"><i data-icon="store"></i><span>Sát cửa nhà</span><i data-icon="plus"></i></button>
+    <div>Lối đi giữa nhà và rào tôn chỉ còn một dải hẹp. Nhiều nhà treo mành, đóng kín cửa mà bàn ghế vẫn bám bụi.</div>
+    <button class="choice" data-pick="1" aria-pressed="false"><i data-icon="helmet"></i><span>Bên trong công trường</span><i data-icon="plus"></i></button>
+    <div hidden>Nhóm nghe tiếng khoan, đục và thấy xe tải chở vật liệu ra vào. Nhóm không đo riêng lượng bụi từ từng nguồn.</div>
+    <button class="choice" data-pick="2" aria-pressed="false"><i data-icon="city"></i><span>Cách công trường khoảng 200 m</span><i data-icon="plus"></i></button>
+    <div hidden>Trong khuôn viên chung cư, có người tập thể dục và đi bộ sang Metropolis mà không đeo khẩu trang. Ở khu xa hơn, nhóm không thấy mành che như sát công trường.</div>
+   </div>
+  </div>
+  <div class="photos rise">
+   <div class="stack">
+    <button class="print" data-photo="0" aria-label="Phóng to ảnh thực địa">
+     <img id="fieldPhoto" src="media/loi-di.webp" alt="Lối đi hẹp giữa rào tôn và dãy nhà">
+     <span id="caption">Lối đi sau rào tôn</span><time>16:00</time><i data-icon="zoom"></i>
+    </button>
+   </div>
+   <small>Ảnh của nhóm T2.01 / 12.12.2026</small>
+  </div>
+ </div>
+</section>
+<section class="scene voices" id="loi-ke" data-time="2" aria-labelledby="voiceTitle">
+ <div class="sky" aria-hidden="true"><div class="horizon"></div><div id="orb"></div></div>
+ <div class="wrap rise">
+  <div class="label">Trích âm thanh thực địa</div>
+  <h2 id="voiceTitle">Một ngày <em>ở Kim Mã</em></h2>
+  <div class="day" aria-label="Chọn thời điểm trong lời kể">
+   <button data-voice="0"><i data-icon="sunrise"></i>07–10h</button>
+   <button data-voice="1"><i data-icon="sun"></i>Ban ngày</button>
+   <button data-voice="2" class="active" aria-pressed="true"><i data-icon="sunset"></i>17–19h</button>
+   <button data-voice="3"><i data-icon="moon"></i>Buổi tối</button>
+  </div>
+  <div class="radio">
+   <div aria-live="polite" id="quote">
+    <blockquote></blockquote><h3></h3><p></p>
+   </div>
+   <div class="player">
+    <button class="play clip" aria-label="Phát đoạn phỏng vấn"><i data-icon="play"></i></button>
+    <div class="wavebox"><div class="waveform" aria-hidden="true"></div><input class="seek" type="range" min="0" max="1000" value="0" aria-label="Tua đoạn phỏng vấn">
+    <div class="audioline"><span>Ghi âm gốc</span><output>00:00 / 00:15</output></div></div>
+   </div>
+  </div>
+  <small>Khung giờ theo lời kể của từng người. Nhóm không đo nồng độ bụi theo giờ.</small>
+ </div>
+</section>
+<section class="scene findings" id="phat-hien" aria-labelledby="findingTitle">
+ <div class="wrap rise">
+  <div class="label">Phát hiện · 5 lượt trò chuyện</div>
+  <h2 id="findingTitle">Hỏi về bụi, <em>nghe chuyện lối đi.</em></h2>
+  <div class="columns insight">
+   <div class="graph" aria-label="Các chủ đề được ghi nhận trong 5 lượt trò chuyện">
+    <button data-fact="0" class="active"><span>Chủ yếu tự xoay xở</span><b>4/5</b></button>
+    <button data-fact="1"><span>Gặp khó vì rào chắn</span><b>3/5</b></button>
+    <button data-fact="2"><span>Nhắc tới vấn đề hô hấp</span><b>2/5</b></button>
+    <button data-fact="3"><span>Muốn nhận tin về không khí</span><b>1/5</b></button>
+   </div>
+   <div class="detail" aria-live="polite"><div class="big"></div><div><h3></h3><p></p></div></div>
+  </div>
+  <small>Mỗi biểu tượng ứng với một lượt trò chuyện. Một lượt có thể đề cập nhiều chủ đề. Mẫu nhỏ này chỉ phản ánh những gì nhóm ghi nhận.</small>
+ </div>
+</section>
+<section class="scene evidence" id="doi-chieu" aria-labelledby="evidenceTitle">
+ <div class="wrap columns">
+  <div class="rise">
+   <div class="label">Đối chiếu · Dữ liệu công khai</div>
+   <h2 id="evidenceTitle">Khách ghé<br><em>bằng lối nào?</em></h2>
+   <p>“Dịch vụ thì phải có người đi qua đi lại chứ.”</p>
+   <button class="clip textclip" data-label="Nghe anh sửa xe" data-track="sua-xe"><i data-icon="wave"></i><span>Nghe anh sửa xe</span></button>
+   <div class="sources-mini"><button class="pill dark" id="hypotheses"><i data-icon="layers"></i>Xem 3 giả thuyết</button></div>
+  </div>
+  <div class="paper rise">
+   <div class="perforate"></div>
+   <div class="stamp">S9</div>
+   <div class="label">Kim Mã / Tuyến số 3</div>
+   <div class="metric"><strong>≈ 23</strong><span>cửa hàng</span></div>
+   <p>Báo cáo ADB ghi nhận doanh số giảm khi khách khó tiếp cận cửa hàng hoặc thiếu chỗ đỗ xe.</p>
+   <a href="https://www.adb.org/sites/default/files/project-documents/40080/40080-013-smr-1158216-en.pdf#page=47" target="_blank" rel="noopener">ADB, báo cáo giám sát xã hội, tr. 47</a>
+   <div class="divider"></div>
+   <div class="metric"><strong>≈ 400 m</strong><span>rào chắn</span></div>
+   <p>Thành phố cho biết đơn vị thi công đã thu hẹp rào từ 0,5 đến 1 m trên đoạn này để giảm ùn tắc.</p>
+   <a href="https://hanoi.gov.vn/tin-tuc-su-kien-noi-bat/day-nhanh-tien-do-thi-cong-thu-hep-rao-chan-hoan-tra-mat-bang-giam-un-tac-giao-thong-4260227124927368.htm" target="_blank" rel="noopener">Cổng thông tin Hà Nội, 27/02/2026</a>
+  </div>
+ </div>
+</section>
+<section class="scene finale" id="co-hoi" aria-labelledby="endTitle">
+ <div class="night" aria-hidden="true"></div><div class="stars" aria-hidden="true"></div>
+ <div class="wrap rise">
+  <div class="label">Cơ hội · Từ phản ứng đến chủ động</div>
+  <h2 id="endTitle">Nếu được<br><em>biết trước?</em></h2>
+  <p>Làm thế nào để người dân quanh ga Kim Mã biết trước khi nào bụi, ồn hoặc lối đi thay đổi để chủ động bảo vệ sức khỏe, đi lại và buôn bán?</p>
+  <div class="people"><button class="active" data-need="0">Cư dân</button><button data-need="1">Người đi làm</button><button data-need="2">Hộ kinh doanh</button></div>
+  <div id="need" aria-live="polite"></div>
+  <div class="row"><button id="sources" class="pill light"><i data-icon="book"></i>Nguồn tư liệu</button>
+  <a class="again" href="#mo-dau"><i data-icon="again"></i>Về đầu trang</a></div>
+ </div>
+</section>
+</main>
+<aside id="remote" hidden aria-label="Điều khiển trình chiếu">
+ <button id="prev" title="Chương trước (←)" aria-label="Chương trước"><i data-icon="prev"></i></button>
+ <span id="counter">1 / 6</span>
+ <button id="next" title="Chương tiếp (→)" aria-label="Chương tiếp"><i data-icon="next"></i></button>
+ <button id="clock" title="Tạm dừng đồng hồ" aria-label="Tạm dừng đồng hồ"><i data-icon="pause"></i><time>05:00</time></button>
+ <button id="restart" aria-label="Đặt lại 5 phút" title="Đặt lại 5 phút"><i data-icon="again"></i></button>
+ <button id="leave" aria-label="Thoát trình chiếu" title="Thoát (Esc)"><i data-icon="close"></i></button>
+</aside>
+<dialog id="modal" aria-labelledby="modalTitle"><button class="round close" aria-label="Đóng"><i data-icon="close"></i></button><div class="dialogbody"></div></dialog>
+<div id="toast" role="status"></div>
+<audio id="audio" preload="metadata"></audio>
+</body>
+</html>
